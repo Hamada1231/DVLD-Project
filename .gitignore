@@ -1,0 +1,17 @@
+bin/
+obj/
+Debug/
+Release/
+*.user
+*.suo
+*.cache
+.vs/
+.vscode/
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.bak
+*.log
+Thumbs.db
+.DS_Store
